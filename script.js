@@ -4,7 +4,7 @@ input.addEventListener("keypress", function(event){
     if(event.key === "Enter"){
         addTask();
     }
-})
+});
 
 function addTask(){
 
@@ -17,9 +17,10 @@ function addTask(){
 
     let li = document.createElement("li");
 
-    li.innerHtml = `
-    <span onclick = "toggleTask(this)">${task}</span>
-    <button onclick = "deleteTask(this)"> ❌ </button>`;
+    li.innerHTML = `
+    <span onclick="toggleTask(this)">${task}</span>
+    <button onclick="deleteTask(this)">❌</button>
+    `;
 
     document.getElementById("taskList").appendChild(li);
 
